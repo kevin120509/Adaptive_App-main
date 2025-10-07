@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "128080862637",
+    "project_id": "planning-with-ai-3d0a0",
+    "storage_bucket": "planning-with-ai-3d0a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128080862637:android:6629b8a419ebb1f1349524",
+        "android_client_info": {
+          "package_name": "com.example.adaptive_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVGpLcvYY-6kaubvhRCbKRIh_pUVnq8wc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

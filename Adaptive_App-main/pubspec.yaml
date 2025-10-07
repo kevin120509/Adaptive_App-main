@@ -1,0 +1,30 @@
+name: adaptive_app
+description: An adaptive app that showcases how to build adaptive apps in Flutter.
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flex_color_scheme: ^8.3.0
+  flutter_adaptive_scaffold: ^0.1.7+1
+  go_router: ^10.1.0
+  
+  # PAQUETE AÑADIDO: El estándar para login con Google
+  google_sign_in: ^6.1.5
+
+  googleapis: ^11.4.0
+  googleapis_auth: ^1.4.1
+  provider: ^6.0.5
+  url_launcher: ^6.1.14
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true

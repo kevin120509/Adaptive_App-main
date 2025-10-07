@@ -1,0 +1,27 @@
+I have identified the problem. The error `PlatformException(sign_in_failed, com.google.android.gms.common.api.ApiException: 10:)` indicates a configuration issue with your Google Sign-In setup on Android. You are currently using a 'Desktop' client ID, but for Android, you must use an 'Android' client ID and for a web app, you must use a 'Web' client ID.
+
+To fix this, you need to create the appropriate credentials in the Google Cloud Console. Please follow these steps:
+
+1.  **Generate SHA-1 Fingerprint:**
+    Open a terminal in the `android` directory of your project and run:
+    ```
+    ./gradlew signingReport
+    ```
+    Copy the SHA-1 fingerprint for the `debug` variant.
+
+2.  **Create Android Credentials:**
+    *   Go to the [Google Cloud Console Credentials page](https://console.cloud.google.com/apis/credentials).
+    *   Click **CREATE CREDENTIALS** and select **OAuth client ID**.
+    *   Choose **Android** as the application type.
+    *   Enter your app's package name (from `android/app/build.gradle.kts`).
+    *   Paste the SHA-1 fingerprint.
+    *   Click **CREATE**.
+
+3.  **Create Web Credentials:**
+    *   Go back to the [Credentials page](https://console.cloud.google.com/apis/credentials).
+    *   Click **CREATE CREDENTIALS** and select **OAuth client ID**.
+    *   Choose **Web application**.
+    *   Under **Authorized JavaScript origins**, add `http://localhost` and any port you use for testing (e.g., `http://localhost:8080`).
+    *   Click **CREATE** and copy the generated **client ID**.
+
+I will now update the code to use these new credentials. I will add placeholders for you to insert your new client IDs.
